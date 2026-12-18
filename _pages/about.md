@@ -86,7 +86,7 @@ Shiying Huang, Liang Lin, Yuer Li, Kaiwen Luo, Zhenhong Zhou, An Zhang, Junhao D
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/echo.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/echo.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **EchoDistill: Robust Large Audio Language Models Via Noisy-to-Clean Self-Distillation**
@@ -110,7 +110,7 @@ Kaiwen Luo, Liang Lin, Moayad Aloqaily, Dexian Wang, Zhenhong Zhou, Junwei Zhang
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under Review</div><img src='images/survey1.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TMLR 2026</div><img src='images/survey1.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 **A Survey of Large Audio Language Models: Generalization, Trustworthiness, and Outlook**
